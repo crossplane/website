@@ -19,6 +19,7 @@ import alaudaLogo from 'public/alauda-logo.svg';
 import infracloudLogo from 'public/infracloud-logo.svg';
 import procedureLogo from 'public/procedure-logo.svg';
 import kodekloudLogo from 'public/kodekloud-logo.svg';
+import oreonItLogo from 'public/oreon-it-logo.svg';
 import cncfLogoColor from 'public/cncf-logo-color.png';
 import gradientGraphicHeader from 'public/background-graphics/gradient-graphic-header.png';
 import gradientGraphicSM from 'public/background-graphics/gradient-graphic-sm.png';
@@ -156,6 +157,17 @@ const companies: Company[] = [
       'cloud-native workflows.',
     learnMoreUrl: 'https://kode.wiki/41OZSIX',
     githubUrl: 'https://github.com/kodekloudhub',
+  },
+  {
+    logo: oreonItLogo,
+    alt: 'Oreon IT logo',
+    name: 'Oreon IT',
+    description:
+      'Oreon IT is a London platform engineering and DevOps consultancy. They design and run ' +
+      'Crossplane control planes on Kubernetes, with compositions for AWS, Google Cloud and Azure ' +
+      'resources, delivered through GitOps.',
+    learnMoreUrl: 'https://www.oreonit.com/platform-engineering-consulting-services/',
+    githubUrl: 'https://github.com/oreondev',
   },
 ];
 
